@@ -10,16 +10,16 @@ Creating more efficient robot foundation models based on deployment data that ca
 
 - More efficient robot foundation models for continual learning: models that keep learning after deployment without forgetting old skills or retraining from scratch.
 - Learning and memory mechanisms for state-space models in JEPA, and a scaling law for JEPA world models on robotics tasks.
-- Papers: accepted at the CoRL 2026 Workshop on Memory for Robot Foundation Models and the NeurIPS 2026 Workshop on Long-Context Foundation Models ([code and results](https://github.com/stevenybuilder/jepa_steering)).
+- Papers: MemJEPA (CoRL 2026) and Second-Read Divergence (NeurIPS 2026) ([code and results](https://github.com/stevenybuilder/jepa_steering)).
 - Write-ups: [Reading and steering motion in V-JEPA 2](https://github.com/stevenybuilder/jepa_physics) and [instruction following in π0.5](https://stevenybuilder.github.io/pick-it-up/).
 
 <br clear="right"/>
 
 ## Background
 
-Incoming MSCS student, Spring 2027.
+MSCS Student at Columbia
 
-**Publications.** Two single-author workshop papers in 2026 (CoRL and NeurIPS) on memory and context reuse in JEPA world-model planners.
+**Publications.** Two single-author papers on memory and context reuse in JEPA world-model planners (CoRL 2026 and NeurIPS 2026).
 
 **Spatial navigation and memory research.** Student researcher at UC Irvine's Center for the Neurobiology of Learning and Memory (Stark Lab). Built scalable computer vision and deep learning pipelines in Python for fMRI brain images in studies of spatial navigation and hippocampal pattern separation.
 
@@ -48,7 +48,7 @@ Incoming MSCS student, Spring 2027.
 
 | | | |
 |---|---|---|
-| [**jepa_steering**](https://github.com/stevenybuilder/jepa_steering) | Activation steering inside the JEPA-WM predictor: second-read divergence of action patches, planner search effects and a precision-dependent geometry result. Paper accepted at the NeurIPS 2026 LCFM workshop. | PyTorch, scikit-learn |
+| [**jepa_steering**](https://github.com/stevenybuilder/jepa_steering) | Activation steering inside the JEPA-WM predictor: second-read divergence of action patches, planner search effects and a precision-dependent geometry result. | PyTorch, scikit-learn |
 | [**jepa_physics**](https://github.com/stevenybuilder/jepa_physics) | Reads and steers physical variables inside V-JEPA 2 and asks whether the predictor uses them. Spline versus straight edits at held-out values, token-level binding, position and contact through the forecast. | PyTorch, transformers, scikit-learn |
 | [**NeuroAD**](https://github.com/stevenybuilder/NeuroAD) | Confound ablation for a frozen JEPA-style 3D imaging encoder. Shows the embedding decodes scanner field strength as readily as disease, then harmonizes it away label-blind. Built at the Claude Life Sciences hackathon with Gladstone Institutes. [Demo video](https://www.youtube.com/watch?v=Q1F49sy4BC0). | PyTorch, scikit-learn, FastAPI, Cloud Run |
 | **TrueDose AI** | Robotic medication-safety cabinet: ESP32 firmware, vision-based medication identification, a real actuator delivering the dose. Best Use of Convex, AI Valley Robotics Hackathon. | C/C++, Python, Convex |
@@ -58,7 +58,3 @@ Incoming MSCS student, Spring 2027.
 | [**Sentinel**](https://github.com/stevenybuilder/sentinel-agent-security) | Runtime security layer for autonomous agents: investigators verify claims, a policy gate blocks risky actions, confirmed attacks become AST-validated scoring rules. [Live](https://sentinelapp-delta.vercel.app). | Python, asyncio, FastAPI, React |
 | [**AI Meeting Autopilot**](https://github.com/stevenybuilder/ai-meeting-autopilot) | Live transcription, commitment extraction and action dispatch across Slack, Calendar, Gmail and BigQuery over WebSockets. | Python, Gemini, Cloud STT, Terraform |
 | [**Together**](https://github.com/stevenybuilder/together-presence-agent) | Bidirectional live speech translation with scene narration, then a generated storybook and memory video from the call. | Gemini Live, Deepgram, Veo |
-
-## Activity
-
-<img src="contributions.svg" alt="Steven Yang's GitHub contributions, last six months" width="420"/>
