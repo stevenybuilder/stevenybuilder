@@ -2,6 +2,8 @@
 
 I’m a computer science graduate student at Columbia University focused on model training for physical AI. I build [world models for robotics](https://github.com/corl2026-memory/corl2026-memory.github.io/blob/main/papers/051.pdf), develop [computer vision systems for 3D reconstruction](https://stevenybuilder.github.io/rgb-to-3d-asset/) and use [reinforcement learning to train autonomous driving policies](https://stevenybuilder.github.io/driving-rl/).
 
+At Experian, I led three engineering teams that built AI agents with Google Gemini to explain which factors affected a person’s credit score.
+
 | Project | What I built | Results |
 | :--- | :--- | :--- |
 | [**BADAS 3.0**](https://github.com/stevenybuilder/driving-rl) | Sped up GRPO training **12.4× per round** by scoring trajectories in CUDA. All 204,876 scores matched the CPU reference within 6e-8. | [GPU benchmark](https://stevenybuilder.github.io/driving-rl/#gpu) · [Driving policy](https://stevenybuilder.github.io/driving-rl/#open-loop) |
