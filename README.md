@@ -1,12 +1,14 @@
 # Steven Yang
 
-I train driving policies, build GPU simulators and reconstruct 3D objects from video. I’m a computer science graduate student at Columbia University.
+I study how robots learn to act from video. I train driving policies, test them in simulated traffic and build 3D models of objects as people turn them in their hands.
+
+**Columbia University** · M.S. in Computer Science · Robot learning, 3D vision and GPU simulation
 
 | Project | What I built | Results |
 | :--- | :--- | :--- |
-| [**BADAS 3.0**](https://github.com/stevenybuilder/driving-rl) | Batched NAVSIM trajectory scoring in CUDA. **12.4× faster GRPO training rounds** with all 204,876 scores matching the CPU reference within 6e-8. | [GPU benchmark](https://stevenybuilder.github.io/driving-rl/#gpu) · [Driving policy](https://stevenybuilder.github.io/driving-rl/#open-loop) |
+| [**BADAS 3.0**](https://github.com/stevenybuilder/driving-rl) | Sped up GRPO training **12.4× per round** by scoring trajectories in CUDA. All 204,876 scores matched the CPU reference within 6e-8. | [GPU benchmark](https://stevenybuilder.github.io/driving-rl/#gpu) · [Driving policy](https://stevenybuilder.github.io/driving-rl/#open-loop) |
 | [**PhysicsNeMo**](https://github.com/stevenybuilder/fluid-dynamics-wm) | Trained a 3D latent grid to predict airflow and temperature. **46% lower temperature error** than a UNet on 192 held-out server rooms. | [CUDA kernels](https://github.com/stevenybuilder/fluid-dynamics-wm/tree/main/gpu) · [Simulations](https://stevenybuilder.github.io/latent-grid-cfd/) |
-| [**VGGT-1B**](https://github.com/stevenybuilder/rgb-to-3d-asset) | Adapted a camera pose model to track an object turning in a hand. **68.9% → 82.7%** of frames within 30° on held-out HO-Cap video. | [Training code](https://github.com/stevenybuilder/vggt-object-tracking/tree/main/train) · [3D gallery](https://stevenybuilder.github.io/rgb-to-3d-asset/#gallery) |
+| [**VGGT-1B**](https://github.com/stevenybuilder/rgb-to-3d-asset) | Repurposed a camera pose model to track object rotation. The share of frames within 30° rose from **68.9% to 82.7%** on held-out HO-Cap video. | [Training code](https://github.com/stevenybuilder/vggt-object-tracking/tree/main/train) · [3D gallery](https://stevenybuilder.github.io/rgb-to-3d-asset/#gallery) |
 
 [![A paddle in the original video, hand and object masks, and the textured 3D reconstruction.](https://raw.githubusercontent.com/stevenybuilder/rgb-to-3d-asset/main/assets/media/teaser.jpg)](https://stevenybuilder.github.io/rgb-to-3d-asset/#gallery)
 
