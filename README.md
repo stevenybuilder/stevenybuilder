@@ -2,7 +2,7 @@
 
 I’m a computer science graduate student at Columbia University focused on model training for physical AI. I build <ins>world models</ins> for robotics, develop <ins>computer vision</ins> systems for 3D reconstruction and use <ins>reinforcement learning</ins> to train autonomous driving policies.
 
-I led three teams to build AI agents in Google Gemini using the Google Agent Development Kit ([ADK](https://adk.dev/)).
+Previously, I led three teams to build AI agents in Google Gemini using the Google Agent Development Kit ([ADK](https://adk.dev/)).
 
 ### Selected projects
 
