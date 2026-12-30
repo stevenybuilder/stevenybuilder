@@ -14,13 +14,13 @@ I’m a computer science graduate student at Columbia University focused on mode
 
 ## Research papers
 
-**CoRL 2026** · *MemJEPA: Learning What a Latent World-Model Planner Must Remember* · [Paper repository](https://github.com/corl2026-memory/corl2026-memory.github.io/blob/main/papers/051.pdf)  
+**CoRL 2026** · *MemJEPA* · [Paper repository](https://github.com/corl2026-memory/corl2026-memory.github.io/blob/main/papers/051.pdf)  
 Memory for Robot Foundation Models. I trained a recurrent world model to predict a robot’s state when it disappears from view. Success under occlusion rose from 13% to 78% across reaching, pushing and navigation.
 
-**NeurIPS 2026** · *Second-Read Divergence: Context Reuse in JEPA-WM* · [Code and results](https://github.com/stevenybuilder/jepa_steering)  
+**NeurIPS 2026** · *Second-Read Divergence* · [Code and results](https://github.com/stevenybuilder/jepa_steering)  
 Long-Context Foundation Models. A planner can predict the same next state and still choose a different action. I traced the discrepancy to how it rereads actions from memory.
 
-More experiments · [Steering motion in V-JEPA 2](https://github.com/stevenybuilder/jepa_physics) · [Following instructions in π0.5](https://stevenybuilder.github.io/pick-it-up/)
+More research · [Steering motion in V-JEPA 2](https://github.com/stevenybuilder/jepa_physics) · [Following instructions in π0.5](https://stevenybuilder.github.io/pick-it-up/)
 
 I previously studied spatial navigation and memory in UC Irvine’s Stark Lab and taught sections of Stanford’s Probability for AI.
 
