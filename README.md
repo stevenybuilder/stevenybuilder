@@ -44,4 +44,4 @@ I previously studied spatial navigation and memory in UC Irvine’s Stark Lab an
 - Google DeepMind Hackathon · Best Use of DigitalOcean for [AI Meeting Autopilot](https://github.com/stevenybuilder/ai-meeting-autopilot), March 2026
 - AI Valley Robotics & Hardware Hackathon · Best Use of Convex for an ESP32 project, November 2025
 
-[Writing](https://stevenybuilder.github.io/) · [LinkedIn](https://www.linkedin.com/in/stevenyang99) · [X](https://x.com/stevenytechs) · [Email](mailto:stevenybusiness@gmail.com)
+[Writing](https://stevenybuilder.github.io/) · [LinkedIn](https://www.linkedin.com/in/stevenyang99) · [X](https://x.com/stevenyangt) · [Email](mailto:stevenybusiness@gmail.com)
