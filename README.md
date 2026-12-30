@@ -1,60 +1,24 @@
 # Steven Yang
 
-Creating more efficient robot foundation models based on deployment data that can perform well on long horizon and complex planning tasks in spatial navigation.
+I train driving policies, build GPU simulators and reconstruct 3D objects from video. I’m a computer science graduate student at Columbia University.
 
-[Writing](https://stevenybuilder.github.io) · [LinkedIn](https://www.linkedin.com/in/stevenyang99) · [X](https://x.com/stevenytechs) · [Email](mailto:stevenybusiness@gmail.com)
+| Project | What I built | Results |
+| :--- | :--- | :--- |
+| [**BADAS 3.0**](https://github.com/stevenybuilder/driving-rl) | Batched NAVSIM trajectory scoring in CUDA. **12.4× faster GRPO training rounds** with all 204,876 scores matching the CPU reference within 6e-8. | [GPU benchmark](https://stevenybuilder.github.io/driving-rl/#gpu) · [Driving policy](https://stevenybuilder.github.io/driving-rl/#open-loop) |
+| [**PhysicsNeMo**](https://github.com/stevenybuilder/fluid-dynamics-wm) | Trained a 3D latent grid to predict airflow and temperature. **46% lower temperature error** than a UNet on 192 held-out server rooms. | [CUDA kernels](https://github.com/stevenybuilder/fluid-dynamics-wm/tree/main/gpu) · [Simulations](https://stevenybuilder.github.io/latent-grid-cfd/) |
+| [**VGGT-1B**](https://github.com/stevenybuilder/rgb-to-3d-asset) | Adapted a camera pose model to track an object turning in a hand. **68.9% → 82.7%** of frames within 30° on held-out HO-Cap video. | [Training code](https://github.com/stevenybuilder/vggt-object-tracking/tree/main/train) · [3D gallery](https://stevenybuilder.github.io/rgb-to-3d-asset/#gallery) |
 
-## What I'm Working On
+[![A paddle in the original video, hand and object masks, and the textured 3D reconstruction.](https://raw.githubusercontent.com/stevenybuilder/rgb-to-3d-asset/main/assets/media/teaser.jpg)](https://stevenybuilder.github.io/rgb-to-3d-asset/#gallery)
 
-<img src="https://stevenybuilder.github.io/assets/media/about-steven-yang-headshot.webp" alt="Portrait of Steven Yang" align="right" width="150"/>
+*From left to right, the input video, hand and object masks, and the reconstructed mesh. [Explore the reconstructions →](https://stevenybuilder.github.io/rgb-to-3d-asset/)*
 
-- More efficient robot foundation models for continual learning: models that keep learning after deployment without forgetting old skills or retraining from scratch.
-- Learning and memory mechanisms for state-space models in JEPA, and a scaling law for JEPA world models on robotics tasks.
-- Papers: MemJEPA (CoRL 2026) and Second-Read Divergence (NeurIPS 2026) ([code and results](https://github.com/stevenybuilder/jepa_steering)).
-- Write-ups: [Reading and steering motion in V-JEPA 2](https://github.com/stevenybuilder/jepa_physics) and [instruction following in π0.5](https://stevenybuilder.github.io/pick-it-up/).
+## What should a robot remember?
 
-<br clear="right"/>
+- [**MemJEPA**](https://github.com/corl2026-memory/corl2026-memory.github.io/blob/main/papers/051.pdf) · Memory for Robot Foundation Models at CoRL 2026. I trained a recurrent world model to predict the robot’s state when it disappears from view. Success under occlusion rose from 13% to 78% across reaching, pushing and navigation.
+- [**Second-Read Divergence**](https://github.com/stevenybuilder/jepa_steering) · Long-Context Foundation Models at NeurIPS 2026. A planner can predict the same next state and still choose a different action. I traced the discrepancy to how it rereads actions from memory.
 
-## Background
+More experiments · [Steering motion in V-JEPA 2](https://github.com/stevenybuilder/jepa_physics) · [Following instructions in π0.5](https://stevenybuilder.github.io/pick-it-up/)
 
-MSCS Student at Columbia
+Previously, I studied spatial navigation and memory in the Stark Lab at UC Irvine and taught sections of Stanford’s Probability for AI. My team placed first out of 91 teams at Experian’s Global AI Hackathon.
 
-**Publications.** Two single-author papers on memory and context reuse in JEPA world-model planners (CoRL 2026 and NeurIPS 2026).
-
-**Spatial navigation and memory research.** Student researcher at UC Irvine's Center for the Neurobiology of Learning and Memory (Stark Lab). Built scalable computer vision and deep learning pipelines in Python for fMRI brain images in studies of spatial navigation and hippocampal pattern separation.
-
-**Teaching.** Section leader for Stanford's Probability for AI (Professor Chris Piech).
-
-## Skills
-
-| | |
-|---|---|
-| **Programming** | Python, C/C++, CUDA, SQL, JavaScript/TypeScript, Kotlin, Bash |
-| **Deep learning** | PyTorch, JAX, distributed training (DDP), Triton kernels, vLLM, MLflow, NumPy, pandas, scikit-learn, XGBoost |
-| **Computer vision** | OpenCV, Vision Transformers, DINO, VideoMAE, V-JEPA, Gaussian splatting, MONAI, 3D MRI volumes |
-| **Robotics and world models** | MuJoCo, Isaac Sim, LIBERO, LeRobot, pi0.5, OpenVLA, JEPA-WM, LeWorldModel, DreamerV3, MPC/CEM planning, PPO and reinforcement learning |
-| **Systems** | Docker, Git, Bash, multi-host GPU orchestration, AWS/GCP, FastAPI, Airflow, SQL, Databricks |
-
-## Awards
-
-| | |
-|---|---|
-| Intuit AI/ML Hackathon, June 2026 | 2nd place |
-| Google DeepMind Hackathon, March 2026 | Best Use of DigitalOcean |
-| Experian Global AI Hackathon, November 2025 | 1st of 91 teams |
-| AI Valley Robotics Hackathon, November 2025 | Best Use of Convex |
-
-## Projects
-
-| | | |
-|---|---|---|
-| [**jepa_steering**](https://github.com/stevenybuilder/jepa_steering) | Activation steering inside the JEPA-WM predictor: second-read divergence of action patches, planner search effects and a precision-dependent geometry result. | PyTorch, scikit-learn |
-| [**jepa_physics**](https://github.com/stevenybuilder/jepa_physics) | Reads and steers physical variables inside V-JEPA 2 and asks whether the predictor uses them. Spline versus straight edits at held-out values, token-level binding, position and contact through the forecast. | PyTorch, transformers, scikit-learn |
-| [**NeuroAD**](https://github.com/stevenybuilder/NeuroAD) | Confound ablation for a frozen JEPA-style 3D imaging encoder. Shows the embedding decodes scanner field strength as readily as disease, then harmonizes it away label-blind. Built at the Claude Life Sciences hackathon with Gladstone Institutes. [Demo video](https://www.youtube.com/watch?v=Q1F49sy4BC0). | PyTorch, scikit-learn, FastAPI, Cloud Run |
-| **TrueDose AI** | Robotic medication-safety cabinet: ESP32 firmware, vision-based medication identification, a real actuator delivering the dose. Best Use of Convex, AI Valley Robotics Hackathon. | C/C++, Python, Convex |
-| [**SMB underwriting**](https://github.com/ron2k1/intuit-techweek-smb-underwriting) | Calibrated probability-of-default modeling with 90% intervals and profit-aware approval logic under selection bias and censoring. 2nd place, Intuit TechWeek NYC 2026. | Python, scikit-learn, statsmodels |
-| [**CareGap**](https://github.com/stevenybuilder/caregap-medical-desert-map) | Ranks likely medical deserts with Bayesian trust posteriors, Wilson intervals and conformal sets over a lakehouse pipeline. [Live](https://caregap-app-31043195041.us-central1.run.app/). | Databricks, CatBoost, MLflow, Streamlit |
-| [**Guardia**](https://github.com/stevenybuilder/guardia) | Deployment-risk copilot inside IntelliJ: deterministic Kotlin baseline plus an LLM override grounded in incident citations. | Kotlin, IntelliJ SDK, Datadog |
-| [**Sentinel**](https://github.com/stevenybuilder/sentinel-agent-security) | Runtime security layer for autonomous agents: investigators verify claims, a policy gate blocks risky actions, confirmed attacks become AST-validated scoring rules. [Live](https://sentinelapp-delta.vercel.app). | Python, asyncio, FastAPI, React |
-| [**AI Meeting Autopilot**](https://github.com/stevenybuilder/ai-meeting-autopilot) | Live transcription, commitment extraction and action dispatch across Slack, Calendar, Gmail and BigQuery over WebSockets. | Python, Gemini, Cloud STT, Terraform |
-| [**Together**](https://github.com/stevenybuilder/together-presence-agent) | Bidirectional live speech translation with scene narration, then a generated storybook and memory video from the call. | Gemini Live, Deepgram, Veo |
+[Writing](https://stevenybuilder.github.io/) · [LinkedIn](https://www.linkedin.com/in/stevenyang99) · [X](https://x.com/stevenytechs) · [Email](mailto:stevenybusiness@gmail.com)
