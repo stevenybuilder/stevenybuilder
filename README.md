@@ -19,6 +19,11 @@ I train driving policies, build GPU simulators and reconstruct 3D objects from v
 
 More experiments · [Steering motion in V-JEPA 2](https://github.com/stevenybuilder/jepa_physics) · [Following instructions in π0.5](https://stevenybuilder.github.io/pick-it-up/)
 
-Previously, I studied spatial navigation and memory in the Stark Lab at UC Irvine and taught sections of Stanford’s Probability for AI. My team placed first out of 91 teams at Experian’s Global AI Hackathon.
+Previously, I studied spatial navigation and memory in the Stark Lab at UC Irvine and taught sections of Stanford’s Probability for AI.
+
+**Hackathon wins**
+
+- **Google DeepMind Hackathon** · Best Use of DigitalOcean, March 2026
+- **AI Valley Robotics & Hardware Hackathon** · Best Use of Convex for an ESP32 project, November 2025
 
 [Writing](https://stevenybuilder.github.io/) · [LinkedIn](https://www.linkedin.com/in/stevenyang99) · [X](https://x.com/stevenytechs) · [Email](mailto:stevenybusiness@gmail.com)
