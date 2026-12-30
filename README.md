@@ -1,8 +1,6 @@
 # Steven Yang
 
-I study how robots learn to act from video. I train driving policies, test them in simulated traffic and build 3D models of objects as people turn them in their hands.
-
-**Columbia University** · M.S. in Computer Science · Robot learning, 3D vision and GPU simulation
+I’m a computer science graduate student at Columbia University. I’ve trained [driving policies with reinforcement learning](https://stevenybuilder.github.io/driving-rl/), built [models that reconstruct 3D objects from video](https://stevenybuilder.github.io/rgb-to-3d-asset/) and implemented [a fluid dynamics solver in NVIDIA Warp](https://github.com/stevenybuilder/fluid-dynamics-wm/tree/main/gpu).
 
 | Project | What I built | Results |
 | :--- | :--- | :--- |
@@ -21,7 +19,7 @@ I study how robots learn to act from video. I train driving policies, test them 
 
 More experiments · [Steering motion in V-JEPA 2](https://github.com/stevenybuilder/jepa_physics) · [Following instructions in π0.5](https://stevenybuilder.github.io/pick-it-up/)
 
-Previously, I studied spatial navigation and memory in the Stark Lab at UC Irvine and taught sections of Stanford’s Probability for AI.
+I previously studied spatial navigation and memory in UC Irvine’s Stark Lab and taught sections of Stanford’s Probability for AI.
 
 **Hackathon wins**
 
