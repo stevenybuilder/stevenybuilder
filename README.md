@@ -12,10 +12,13 @@ I’m a computer science graduate student at Columbia University focused on mode
 
 *From left to right, the input video, hand and object masks, and the reconstructed mesh. [Explore the reconstructions →](https://stevenybuilder.github.io/rgb-to-3d-asset/)*
 
-## What should a robot remember?
+## Research papers
 
-- [**MemJEPA**](https://github.com/corl2026-memory/corl2026-memory.github.io/blob/main/papers/051.pdf) · Memory for Robot Foundation Models at CoRL 2026. I trained a recurrent world model to predict the robot’s state when it disappears from view. Success under occlusion rose from 13% to 78% across reaching, pushing and navigation.
-- [**Second-Read Divergence**](https://github.com/stevenybuilder/jepa_steering) · Long-Context Foundation Models at NeurIPS 2026. A planner can predict the same next state and still choose a different action. I traced the discrepancy to how it rereads actions from memory.
+**CoRL 2026** · *MemJEPA: Learning What a Latent World-Model Planner Must Remember* · [Paper repository](https://github.com/corl2026-memory/corl2026-memory.github.io/blob/main/papers/051.pdf)  
+Memory for Robot Foundation Models. I trained a recurrent world model to predict a robot’s state when it disappears from view. Success under occlusion rose from 13% to 78% across reaching, pushing and navigation.
+
+**NeurIPS 2026** · *Second-Read Divergence: Context Reuse in JEPA-WM* · [Code and results](https://github.com/stevenybuilder/jepa_steering)  
+Long-Context Foundation Models. A planner can predict the same next state and still choose a different action. I traced the discrepancy to how it rereads actions from memory.
 
 More experiments · [Steering motion in V-JEPA 2](https://github.com/stevenybuilder/jepa_physics) · [Following instructions in π0.5](https://stevenybuilder.github.io/pick-it-up/)
 
@@ -23,7 +26,7 @@ I previously studied spatial navigation and memory in UC Irvine’s Stark Lab an
 
 **Hackathon wins**
 
-- **Google DeepMind Hackathon** · Best Use of DigitalOcean, March 2026
+- **Google DeepMind Hackathon** · Best Use of DigitalOcean for [AI Meeting Autopilot](https://github.com/stevenybuilder/ai-meeting-autopilot), March 2026
 - **AI Valley Robotics & Hardware Hackathon** · Best Use of Convex for an ESP32 project, November 2025
 
 [Writing](https://stevenybuilder.github.io/) · [LinkedIn](https://www.linkedin.com/in/stevenyang99) · [X](https://x.com/stevenytechs) · [Email](mailto:stevenybusiness@gmail.com)
