@@ -1,6 +1,6 @@
 # Steven Yang
 
-I’m a computer science graduate student at Columbia University. I’ve trained [driving policies with reinforcement learning](https://stevenybuilder.github.io/driving-rl/), built [models that reconstruct 3D objects from video](https://stevenybuilder.github.io/rgb-to-3d-asset/) and implemented [a fluid dynamics solver in NVIDIA Warp](https://github.com/stevenybuilder/fluid-dynamics-wm/tree/main/gpu).
+I’m a computer science graduate student at Columbia University. I’ve trained [driving policies with reinforcement learning](https://stevenybuilder.github.io/driving-rl/), built [models that reconstruct 3D objects from video](https://stevenybuilder.github.io/rgb-to-3d-asset/) and developed [CUDA kernels for fluid dynamics models](https://github.com/stevenybuilder/fluid-dynamics-wm/tree/main/gpu).
 
 | Project | What I built | Results |
 | :--- | :--- | :--- |
